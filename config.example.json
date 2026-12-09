@@ -1,0 +1,17 @@
+{
+  "labeled_root": "data/labeled",
+  "negative_root": "data/negative",
+  "train_slides": "data/train.txt",
+  "val_slides": "data/val.txt",
+  "train_negative_slides": "data/train_negative.txt",
+  "val_negative_slides": "data/val_negative.txt",
+  "imagenet": true,
+  "output_dir": "runs/prostate",
+  "crop_size": 2048,
+  "batch_size": 6,
+  "workers": 0,
+  "epochs": 100,
+  "train_samples": 1200,
+  "val_samples": 120,
+  "focal_alpha": 0.75
+}
