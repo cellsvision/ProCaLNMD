@@ -127,4 +127,4 @@ Training uses geometric and color augmentation. The loss combines 0.1 × focal T
 
 ## Third-party notices
 
-The decoder is adapted from segmentation_models.pytorch and retains its BSD notice. The RAdam optimizer is adapted from Liyuan Liu's implementation. License texts are included in `licenses/`.
+The decoder is adapted from segmentation_models.pytorch and retains its BSD notice. The RAdam optimizer is adapted from Liyuan Liu's implementation.
